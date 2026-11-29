@@ -9,10 +9,10 @@ NOTES="${2:-docs/green-zkillz/ALPHA.md}"
 ZIP="$("$PY" scripts/green-zkillz/archive.py)"
 TARGET="${GITHUB_SHA:-$(git rev-parse HEAD)}"
 if gh release view "$TAG" >/dev/null 2>&1; then
-  gh release edit "$TAG" --notes-file "$NOTES" --prerelease
+  gh release edit "$TAG" --title "$TAG" --notes-file "$NOTES" --prerelease
   gh release upload "$TAG" "$ZIP" --clobber
 else
-  gh release create "$TAG" --title "green-zkillz $TAG" --notes-file "$NOTES" --prerelease --generate-notes --target "$TARGET" "$ZIP"
+  gh release create "$TAG" --title "$TAG" --notes-file "$NOTES" --prerelease --generate-notes --target "$TARGET" "$ZIP"
 fi
 if [ -z "${CI:-}" ] && [ -t 1 ]; then
   gh release view "$TAG" --web
