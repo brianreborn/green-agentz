@@ -48,6 +48,7 @@
 ```
 
 - **REQ-SYS-06 [Local Output Proxy & Token Interceptor]:** The system must prevent raw stream ingestion (e.g., standard output, standard error, verbose build tails) from entering the inference context window. All execution streams must be intercepted by a local parser that strips structural redundancies, deduplicates repetitive loops, and passes only abstracted structural deltas to the model.
+- **REQ-SYS-07 [Dual-Mode Skill Composition & Cross-Project Injection]:** Every skill under `skills/<id>/SKILL.md` **and** every compiled prompt frame under `green-roomz/policies/frames/*.md` must be **individually loadable as a standalone `/skill`** (standard YAML frontmatter with `name`, `description`, and `metadata`, startup/lifetime flags where applicable, and full operational detail—never a gutted summary) **and** composable as part of the **compiled suite** (`skills/index.json` + `pack/MANIFEST.json`). The `green-roomz` prompt compiler (`src/compile-prompt.mjs`) strips leading YAML frontmatter when layering frames into `build/prompts/`, allowing the same source file to serve standalone `/skill` loaders, `green-roomz` system-prompt compilation, and fleet/catalog injection (`familia` `skills/catalog.json` / future `green-fleetz`) without violating `MICROKERNEL_MAX_CHARS` or critical-kernel isolation (`MFL-3`, `MFL-21`).
 
 ## 3. Core Component Skill Specifications
 

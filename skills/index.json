@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "home": "green-zkillz",
+  "repo": "https://github.com/brianreborn/green-agentz",
+  "skills": [
+    {
+      "id": "green-zkillz",
+      "path": "skills/green-zkillz",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": true,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "green-probe",
+      "path": "skills/green-probe",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": true,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "green-bootstrap",
+      "path": "skills/green-bootstrap",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": true,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "green-ingest",
+      "path": "skills/green-ingest",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": true,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "green-format",
+      "path": "skills/green-format",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": true,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "green-deploy",
+      "path": "skills/green-deploy",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": true,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "etioz",
+      "path": "skills/etioz",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": false,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "artemis-android-skill",
+      "path": "skills/artemis-android-skill",
+      "license": "Apache-2.0",
+      "license_file": "skills/artemis-android-skill/LICENSE",
+      "adds_tools": true,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "use_freebsd_style",
+      "path": "skills/use_freebsd_style",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": false,
+      "standalone": true,
+      "compiled_frame": null
+    },
+    {
+      "id": "use_prolog",
+      "path": "skills/use_prolog",
+      "license": "BSD-3-Clause",
+      "license_file": "docs/green-zkillz/LICENSE",
+      "adds_tools": false,
+      "standalone": true,
+      "compiled_frame": "use-prolog"
+    }
+  ]
+}

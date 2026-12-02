@@ -18,6 +18,11 @@ That merges `skills/` into Grok `[skills].paths`. It does not copy files.
 
 Zip: `python scripts/green-zkillz/archive.py` → `dist/green-zkillz-0.1.0-alpha.zip`.
 
+> **Release asset vs. GitHub source archives:** GitHub automatically attaches
+> full-repository `Source code (zip)` and `Source code (tar.gz)` archives to
+> every release. The companion asset `green-zkillz-0.1.0-alpha.zip` is the
+> **filtered** pack zip (`skills/` + `systems/green-brainz`, no `green-roomz`).
+
 ## Publish
 
 Needs [GitHub CLI](https://cli.github.com/) (`gh auth login`).
